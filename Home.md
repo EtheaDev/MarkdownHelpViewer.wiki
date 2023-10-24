@@ -25,7 +25,7 @@
 
 - [How to integrate the Help](How-to-integrate-the-Help) (The Demo project)
 
-- Editing the Help, using Markdown Text Editor
+- [Editing the Help using Markdown Text Editor](Editing-the-help-using-markdown-text-editor)
 
 - [Markdown Help Viewer in action](Markdown-Help-Viewer-in-action)
 
