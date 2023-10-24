@@ -1,4 +1,4 @@
-### Features
+# Features
 
 - Supports Windows Vista, 7, 8, 10 and 11 (for 32 bits and 64 bits).
 
