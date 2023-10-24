@@ -1,8 +1,8 @@
-# Markdown Help Viewer
+# MarkDown Help Viewer
 
 **Latest Version 1.0.0**
 
-**An integrated help system based on files in Markdown format (and also html), for Delphi applications**
+**An integrated help system based on files in MarkDown format (and also html), for Delphi applications**
 
 - A "Setup" of the "MarkDown Help Viewer" ready to use.
 
