@@ -6,4 +6,4 @@ Then build the run-time package: **MarkDownHelpViewerGroupDXX** and install the 
 
 Remember to add the **"{Folder}\MarkDownHelpViewerGroup\source"** path to use the components in your application or the library path **"{Folder}\MarkDownHelpViewerGroup\Lib\DXX\WinXX\Release"**
 
-*if you need package for other Delphi version not included (newer than XE6) please add a new [Issue](https://github.com/EtheaDev/StyledComponents/issues)*
+*if you need package for other Delphi version not included (newer than XE6) please add a new [Issue](https://github.com/EtheaDev/MarkDownHelpViewer/issues)*
