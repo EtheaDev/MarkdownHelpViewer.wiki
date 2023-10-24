@@ -19,16 +19,16 @@
 
 - [Features](Features)
 
-- [How to Install the Viewer](How to install the viewer)
+- [How to Install the Viewer](How-to-install-the-viewer)
 
 - How to Install the Components
 
-- [How to integrate the Help](How to integrate the Help) (The Demo project)
+- [How to integrate the Help](How-to-integrate-the-Help) (The Demo project)
 
 - Editing the Help, using Markdown Text Editor
 
-- [Markdown Help Viewer in action](Markdown Help Viewer in action)
+- [Markdown Help Viewer in action](Markdown-Help-Viewer-in-action)
 
-- [Markdown Help Viewer in depth](Markdown Help Viewer in depth)
+- [Markdown Help Viewer in depth](Markdown-Help-Viewer-in-depth)
 
-- [Release Notes](Release Notes)
+- [Release Notes](Release-Notes)
