@@ -1,8 +1,0 @@
-- [Features](Features)
-- [How to Install the Viewer](How-to-install-the-viewer)
-- [How to Install the Components](How-to-install-the-components)
-- [How to integrate the Help (The Demo project)](How-to-integrate-the-Help)
-- [Editing the Help using Markdown Text Editor](Editing-the-help-using-markdown-text-editor)
-- [Markdown Help Viewer in action](Markdown-Help-Viewer-in-action)
-- [Markdown Help Viewer in depth](Markdown-Help-Viewer-in-depth)
-- [Release Notes](Release-Notes)
