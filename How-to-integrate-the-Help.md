@@ -1,9 +1,9 @@
-# How to activate this Help into MarkdownHelpViewerDemo Application
+# How to activate this Help into MarkDownHelpViewerDemo Application
 
-Use MarkdownHelpViewer.pas (located into AppInterface folder) in dpr:
+Use MarkDownHelpViewer.pas (located into AppInterface folder) in dpr:
 
 ```Delphi
-  MarkdownHelpViewer in '..\..\AppInterface\MarkDownHelpViewer.pas',
+  MarkDownHelpViewer in '..\..\AppInterface\MarkDownHelpViewer.pas',
 ```
 
 then specify the default file of the help:
