@@ -9,7 +9,7 @@
 1. Subscript <sub>text</sub> and Superscript <sup>text</sup>
 1. Formulas (using [Google Chart API])
 1. ==Markers==
-1. [Reference-style Links][1]
+1. [Reference-style Links]
 
 20 Sep 2023: ver. 1.3.0
 - Added Support for Delphi 12
@@ -37,3 +37,7 @@
 - Support for Windows Light and Dark Themes
 - Settings available for easy customization of GUI
 - Unit MarkdownHelpViewer.pas for Delphi Applications
+
+[Google Chart API]: https://developers.google.com/chart/infographics/docs/formulas
+
+[Reference-style Links]: https://www.markdownguide.org/basic-syntax/#reference-style-links
