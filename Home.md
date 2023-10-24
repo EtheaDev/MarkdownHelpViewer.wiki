@@ -23,7 +23,7 @@
 
 - [How to Install the Components](How-to-install-the-components)
 
-- [How to integrate the Help](How-to-integrate-the-Help) (The Demo project)
+- [How to integrate the Help (The Demo project)](How-to-integrate-the-Help)
 
 - [Editing the Help using Markdown Text Editor](Editing-the-help-using-markdown-text-editor)
 
