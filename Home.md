@@ -15,13 +15,13 @@
 - For editing and prepare the Help manual of your application we suggest to use the Editor contained into
 ["MarkDown Shell Extensions"](https://github.com/EtheaDev/MarkdownShellExtensions) project.
 
-### Index:
+## Index
 
 - [Features](Features)
 
 - [How to Install the Viewer](How-to-install-the-viewer)
 
-- How to Install the Components
+- [How to Install the Components](How-to-install-the-components)
 
 - [How to integrate the Help](How-to-integrate-the-Help) (The Demo project)
 
