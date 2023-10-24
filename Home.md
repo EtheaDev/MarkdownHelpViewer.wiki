@@ -17,7 +17,7 @@
 
 ### Index:
 
-- Features
+- [Features](Features)
 
 - How to Install the Viewer
 
