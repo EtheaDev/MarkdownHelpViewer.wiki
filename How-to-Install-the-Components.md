@@ -1,6 +1,11 @@
 # Installation of Packages for Delphi (from XE6 to Delphi 12)
 
-Open the package group **Vcl.MarkDownHelpViewerGroup.groupproj** from the correct folder of your Delphi version (eg. \MarkDownHelpViewerGroup\Packages\D12).
+To Installa TMarkDownViewer Component, you need to install HTMLViewer Components, from the Project: https://github.com/BerndGabriel/HtmlViewer.git
+
+To simplify the installation, you can use the Packages Group prepared in this Project in the folder: 
+\Ext\HTMLViewer\package\Rad Studio XXX\HTMLViewerPackagesXXX.groupproj
+
+Then, open the package group **Vcl.MarkDownHelpViewerGroup.groupproj** from the correct folder of your Delphi version (eg. \MarkDownHelpViewerGroup\Packages\D12).
 
 Then build the run-time package: **MarkDownHelpViewerGroupDXX** and install the design-time package: **dclMarkDownHelpViewerGroupDXX**.
 
