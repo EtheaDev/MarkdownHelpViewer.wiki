@@ -5,6 +5,8 @@ To Installa TMarkDownViewer Component, you need to install HTMLViewer Components
 To simplify the installation, you can use the Packages Group prepared in this Project in the folder: 
 \Ext\HTMLViewer\package\Rad Studio XXX\HTMLViewerPackagesXXX.groupproj
 
+Build the run-time package: **FrameViewer** and install the design-time package: **dclFrameViewer**: 
+
 Then, open the package group **Vcl.MarkDownHelpViewerGroup.groupproj** from the correct folder of your Delphi version (eg. \MarkDownHelpViewerGroup\Packages\D12).
 
 Then build the run-time package: **MarkDownHelpViewerGroupDXX** and install the design-time package: **dclMarkDownHelpViewerGroupDXX**.
