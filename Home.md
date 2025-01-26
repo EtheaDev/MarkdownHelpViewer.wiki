@@ -1,6 +1,6 @@
 # Markdown Help Viewer [![License](https://img.shields.io/badge/License-Apache%202.0-yellowgreen.svg)](https://opensource.org/licenses/Apache-2.0)
 
-**Latest Version 2.3.2 - 14 Jun 2024**
+**Latest Version 2.3.4 - 26 Jan 2025**
 
 **An integrated help system based on files in Markdown format (and also html), for Delphi and Windows applications**
 
@@ -35,3 +35,4 @@
 - [MarkDown Help Viewer in action](MarkDown-Help-Viewer-in-Action)
 - [MarkDown Help Viewer in depth](MarkDown-Help-Viewer-in-Depth)
 - [Release Notes](Release-Notes)
+- [Export to HTML](Export-To-HTML)
